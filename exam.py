@@ -116,6 +116,7 @@ def merge_walks(w1: List[Tuple[int,int]],
     """
     
     def deltas(w):
+        #w[i][0] = coordinata di x    w[i][1]= coordinata di y
         return [(w[i][0]-w[i-1][0], w[i][1]-w[i-1][1]) for i in range(1,len(w))]
     
     d1 = deltas(w1)
